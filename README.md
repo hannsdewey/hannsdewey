@@ -10,7 +10,7 @@
 
 <div align="center">
  
- 🔭 I’m currently a 4th Year **Computer Science Student**
+ 🔭 Unemployed **
  
  🌱 I’m currently learning **PHP/LARAVEL**
 
